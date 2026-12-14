@@ -1,0 +1,62 @@
+route_id,origin,destination,distance_nm,transit_days,transshipments,route_type,base_freight_usd
+R001,Chennai,Rotterdam,8650,24,1,Transshipment,1850
+R002,Chennai,Rotterdam,9100,27,2,Transshipment,1720
+R003,Chennai,Rotterdam,8950,26,1,Transshipment,1780
+R004,Chennai,Rotterdam,8500,21,0,Direct,2150
+R005,Chennai,Hamburg,8800,25,1,Transshipment,1900
+R006,Chennai,Hamburg,8600,22,0,Direct,2200
+R007,Mumbai,Hamburg,7940,22,1,Transshipment,1800
+R008,Mumbai,Hamburg,8350,25,2,Transshipment,1680
+R009,Mumbai,Hamburg,7800,19,0,Direct,2050
+R010,Mumbai,Rotterdam,7650,20,1,Transshipment,1750
+R011,Mumbai,Rotterdam,7500,18,0,Direct,1980
+R012,Mumbai,Rotterdam,8100,23,2,Transshipment,1620
+R013,Shanghai,Los Angeles,5700,14,0,Direct,2100
+R014,Shanghai,Los Angeles,6100,17,1,Transshipment,1850
+R015,Shanghai,Los Angeles,6450,20,2,Transshipment,1700
+R016,Shanghai,Rotterdam,10500,28,0,Direct,2400
+R017,Shanghai,Rotterdam,11200,32,1,Transshipment,2150
+R018,Shanghai,Rotterdam,11600,35,2,Transshipment,1950
+R019,Singapore,Rotterdam,8300,22,0,Direct,2000
+R020,Singapore,Rotterdam,8700,25,1,Transshipment,1800
+R021,Singapore,Rotterdam,9050,28,2,Transshipment,1690
+R022,Singapore,Los Angeles,7800,20,0,Direct,2250
+R023,Singapore,Los Angeles,8300,23,1,Transshipment,1990
+R024,Ningbo,Long Beach,5850,15,0,Direct,2150
+R025,Ningbo,Long Beach,6250,18,1,Transshipment,1880
+R026,Busan,Los Angeles,5400,13,0,Direct,2050
+R027,Busan,Los Angeles,5900,16,1,Transshipment,1790
+R028,Busan,Rotterdam,10800,29,0,Direct,2350
+R029,Busan,Rotterdam,11400,33,1,Transshipment,2100
+R030,Yokohama,Seattle,4250,11,0,Direct,1950
+R031,Yokohama,Seattle,4700,14,1,Transshipment,1720
+R032,Jebel Ali,Rotterdam,6350,17,0,Direct,1700
+R033,Jebel Ali,Rotterdam,6800,21,1,Transshipment,1520
+R034,Jebel Ali,Singapore,3400,9,0,Direct,1200
+R035,Jebel Ali,Singapore,3850,12,1,Transshipment,1050
+R036,Santos,Rotterdam,5400,15,0,Direct,1850
+R037,Santos,Rotterdam,5950,19,1,Transshipment,1650
+R038,Santos,Hamburg,5600,16,0,Direct,1900
+R039,Santos,Hamburg,6150,20,1,Transshipment,1710
+R040,Antwerp,New York,3400,9,0,Direct,1450
+R041,Antwerp,New York,3800,12,1,Transshipment,1290
+R042,Rotterdam,New York,3350,9,0,Direct,1420
+R043,Rotterdam,New York,3750,12,1,Transshipment,1260
+R044,Rotterdam,Singapore,8300,22,0,Direct,1980
+R045,Rotterdam,Singapore,8700,25,1,Transshipment,1780
+R046,Hamburg,Singapore,8500,23,0,Direct,2020
+R047,Hamburg,Singapore,8900,26,1,Transshipment,1820
+R048,Colombo,Rotterdam,7900,21,0,Direct,1890
+R049,Colombo,Rotterdam,8350,24,1,Transshipment,1710
+R050,Colombo,Hamburg,8100,22,0,Direct,1940
+R051,Colombo,Hamburg,8550,25,1,Transshipment,1750
+R052,Kolkata,Rotterdam,9200,25,1,Transshipment,1950
+R053,Kolkata,Rotterdam,9650,29,2,Transshipment,1810
+R054,Nhava Sheva,Rotterdam,7650,20,1,Transshipment,1750
+R055,Nhava Sheva,Rotterdam,7500,18,0,Direct,1980
+R056,Nhava Sheva,Hamburg,7940,22,1,Transshipment,1800
+R057,Nhava Sheva,Hamburg,7800,19,0,Direct,2050
+R058,Sydney,Singapore,4300,12,0,Direct,1600
+R059,Sydney,Singapore,4800,15,1,Transshipment,1420
+R060,Melbourne,Singapore,4450,13,0,Direct,1650
+R061,Melbourne,Singapore,4950,16,1,Transshipment,1470

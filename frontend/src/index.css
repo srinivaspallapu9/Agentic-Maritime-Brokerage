@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  color-scheme: light;
+
+  /* Harbor Heritage Button Design Tokens */
+  --btn-primary-bg: #527C78;
+  --btn-primary-hover: #426965;
+  --btn-primary-text: #FFFFFF;
+  --btn-secondary-bg: #FFFFFF;
+  --btn-secondary-border: #D9D7D0;
+  --btn-secondary-text: #243746;
+  --btn-secondary-hover: #F4F2EC;
+  --btn-destructive-bg: #B5473C;
+  --btn-destructive-hover: #9F382E;
+  --btn-destructive-text: #FFFFFF;
+  --btn-disabled-bg: #E7E5DF;
+  --btn-disabled-text: #77756F;
+  --btn-disabled-border: #D9D7D0;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: #F4F2EC; /* Warm Paper */
+  color: #243746; /* Harbor Slate */
+}
+
+code, pre {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* Nautical chart graticule & grid backgrounds */
+.bg-nautical-grid {
+  background-image: 
+    linear-gradient(to right, rgba(217, 215, 208, 0.4) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(217, 215, 208, 0.4) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.bg-nautical-chart {
+  background-color: #243746;
+  background-image: 
+    radial-gradient(circle at 50% 50%, rgba(82, 124, 120, 0.15) 0%, transparent 60%),
+    linear-gradient(to right, rgba(217, 215, 208, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(217, 215, 208, 0.08) 1px, transparent 1px);
+  background-size: 100% 100%, 40px 40px, 40px 40px;
+}
+
+/* Custom scrollbars with Stone Grey & Harbor Slate */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F4F2EC;
+}
+::-webkit-scrollbar-thumb {
+  background: #D9D7D0;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B18A58;
+}
+
+/* Respect user's motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-delay: -1ms !important;
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+    background-attachment: initial !important;
+    scroll-behavior: auto !important;
+    transition-delay: 0s !important;
+    transition-duration: 0s !important;
+  }
+}
